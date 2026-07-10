@@ -89,4 +89,20 @@ def show_story(person, action, number, thing):
 # my_story = show_story(sentence, what, number, thing)
 # print(your_story)
 
+def calculate_total(price, percent):
+    '''Not just the tip'''
+    total = round(price + (price * percent/100), 2) # Had to round the entire equation, of course
+    return total
 
+def call_function():
+    '''Calls the calculate_total function'''
+    my_total = calculate_total(20, 15)
+    print(f"I spent ${my_total} on dinner last night.")
+
+def call_function_2():
+    '''Calls the function with different values'''
+    my_total = calculate_total(78.55, 20)
+    print(f"You owe me ${my_total} for lunch.")
+
+call_function()
+call_function_2()
